@@ -1,3 +1,17 @@
 from django.contrib import admin
+from .models import Budget
 
-# Register your models here.
+
+@admin.register(Budget)
+class BudgetAdmin(admin.ModelAdmin):
+    list_display = (
+        "id",
+        "user",
+        "monthly_limit",
+        "month",
+        "year",
+    )
+
+    list_filter = ("month", "year")
+
+    search_fields = ("user__username",)
