@@ -43,7 +43,7 @@ Users create an account, enter income and expenses, select a month and year, and
 
 For example, if a user earns ₹10,000, spends ₹6,000 and sets a budget of ₹8,000, FinTrack displays a monthly balance of ₹4,000, remaining budget of ₹2,000 and budget utilization of 75%.
 
-### Project highlights for recruiters
+### Project highlights
 
 - End-to-end full-stack implementation with a REST API and a React single-page application.
 - JWT authentication, automatic access-token refresh and user-specific data isolation.
